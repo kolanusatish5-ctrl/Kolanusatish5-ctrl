@@ -1,3 +1,38 @@
+<h1 align="center">Hi 👋, I'm Satish Kolanu</h1>
+<h3 align="center">A passionate fullstack learner from India</h3>
+
+- 🌱 I’m currently learning **Python,HTML,CSS,Nodejs**
+
+- 📫 How to reach me **kolanusatish5@gmail.com**
+
+- ⚡ Fun fact **I create new and creative projects**
+
+
+<p align="left">
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # 💫 About Me:
 🔭 I’m currently working on Python and AI/ML projects<br>👯 I’m looking to collaborate on Python and begginer-friendly AI/ML projects<br>🌱 I’m currently learning Python , Machine learning and Data structures<br>💬 Ask me about Python, C programming and AI/ML.<br>
 
